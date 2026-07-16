@@ -21,7 +21,7 @@ Remote sensing and geoinformatics (M.Sc. KIT, 2024). Currently doing some works 
 
 - **SAR / InSAR:** Persistent Scatterer Interferometry (StaMPS, SBAS), Sentinel-1, TerraSAR-X
 - **Optical:** Sentinel-2
-- **LiDAR:** — GEDI
+- **LiDAR:** GEDI
 
 ---
 
