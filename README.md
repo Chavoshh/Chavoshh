@@ -11,7 +11,7 @@ My work sits at the intersection of **Earth observation**, **machine learning**,
 
 ### Featured work
 
-**[gedi-s1s2-agb](https://github.com/Chavoshh/gedi-s1s2-agb)** — A controlled comparison of early vs. late fusion of Sentinel-1 and Sentinel-2 for GEDI-supervised biomass regression over NW Iberia. Full pipeline, wall-to-wall mapping, and manuscript. *Submitted to IEEE GRSL.*
+**[gedi-s1s2-agb](https://github.com/Chavoshh/gedi-s1s2-agb):** A controlled comparison of early vs. late fusion of Sentinel-1 and Sentinel-2 for GEDI-supervised biomass regression over NW Iberia. Full pipeline, wall-to-wall mapping, and manuscript. *Submitted to IEEE GRSL.*
 
 ---
 
