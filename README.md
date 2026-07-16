@@ -7,7 +7,7 @@ My work sits at the intersection of **Earth observation**, **machine learning**,
 - 🛰️ **Multi-sensor fusion** of SAR (Sentinel-1) and optical (Sentinel-2) data
 - 🌲 **Above-ground biomass and canopy structure** mapping from spaceborne LiDAR (GEDI)
 - 🧠 **Deep learning** for geospatial regression and land-surface modeling
-- 🔁 **Reproducible, end-to-end pipelines** — from raw data to publication
+- 🔁 **Reproducible, end-to-end pipelines** - from raw data to publication
 
 ### Featured work
 
