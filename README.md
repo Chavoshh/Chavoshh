@@ -1,30 +1,18 @@
-### Hi, I'm Chavosh 👋
+## Hi, I'm Chavosh 👋
 
-Remote sensing and geoinformatics (M.Sc. KIT, 2024). Currently doing a structured 8-week transition into ML and deep learning for weather-radar and Earth observation applications.
+I'm a remote sensing and geoinformatics researcher (M.Sc., Karlsruhe Institute of Technology) working independently in Karlsruhe, Germany.
 
----
+My work sits at the intersection of **Earth observation**, **machine learning**, and **scientific reproducibility**. I'm especially interested in:
 
-### 8-week ML learning plan — public progress
+- 🛰️ **Multi-sensor fusion** of SAR (Sentinel-1) and optical (Sentinel-2) data
+- 🌲 **Above-ground biomass and canopy structure** mapping from spaceborne LiDAR (GEDI)
+- 🧠 **Deep learning** for geospatial regression and land-surface modeling
+- 🔁 **Reproducible, end-to-end pipelines** — from raw data to publication
 
-| Week | Focus | Repo |
-|------|-------|------|
-| 1 | Environment, Git, PyTorch tensor basics | [python-ml-setup](https://github.com/Chavoshh/python-ml-setup) |
-| 2 | Classical ML workflow, California Housing | [ml-fundamentals](https://github.com/Chavoshh/ml-fundamentals) |
-| 3 | Neural network from scratch (NumPy → PyTorch) on MNIST | [mnist-from-scratch](https://github.com/Chavoshh/mnist-from-scratch) |
-| 4 | CNNs on image data | *coming* |
-| 5 | U-Net and image-to-image tasks | *coming* |
-| 6–8 | Portfolio project — geoscience ML | *coming* |
+### Featured work
+
+**[gedi-s1s2-agb](https://github.com/Chavoshh/gedi-s1s2-agb)** — A controlled comparison of early vs. late fusion of Sentinel-1 and Sentinel-2 for GEDI-supervised biomass regression over NW Iberia. Full pipeline, wall-to-wall mapping, and manuscript. *Submitted to IEEE GRSL.*
 
 ---
 
-### Domain background
-
-- **SAR / InSAR** — Persistent Scatterer Interferometry (StaMPS, SBAS), Sentinel-1, TerraSAR-X
-- **Estimation theory & UQ** — the foundations that connect naturally to ML optimization and probabilistic modeling
-- **Python / HPC** — production data pipelines on Linux clusters
-
----
-
-### Currently
-
-Working through the ML learning plan in parallel with an active job/PhD search in remote sensing, radar processing, and geoscience-adjacent ML.
+📍 Karlsruhe, Germany · 📫 chavosh@outlook.com
