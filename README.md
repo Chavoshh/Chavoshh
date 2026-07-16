@@ -12,4 +12,4 @@ Forest above-ground biomass through deep-learning fusion of GEDI L4A with Sentin
 - SAR / InSAR processing (Sentinel-1, TerraSAR-X)
 
 ### 📫 Contact
-[LinkedIn](https://www.linkedin.com/in/chavosh-almassian) · chavosh@outlook.com
+[LinkedIn](https://www.linkedin.com/in/chavosh-almassian-81a05216a/) · chavosh@outlook.com
