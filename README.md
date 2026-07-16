@@ -1,6 +1,6 @@
 ## Hi, I'm Chavosh 👋
 
-I'm a remote sensing and geoinformatics researcher (M.Sc., Karlsruhe Institute of Technology) working independently in Karlsruhe, Germany.
+I'm a remote sensing and geoinformatics graduate (M.Sc., Karlsruhe Institute of Technology) currently working independently on several projects.
 
 My work sits at the intersection of **Earth observation**, **machine learning**, and **scientific reproducibility**. I'm especially interested in:
 
