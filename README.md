@@ -1,6 +1,6 @@
 ### Hi, I'm Chavosh 👋
 
-Remote sensing and geoinformatics (M.Sc. KIT, 2024). Currently doing some works into ML and deep learning for Earth observation applications.
+Remote sensing and geoinformatics (M.Sc. KIT, 2024). Currently doing a structured 8-week transition into ML and deep learning for weather-radar and Earth observation applications.
 
 ---
 
@@ -19,12 +19,12 @@ Remote sensing and geoinformatics (M.Sc. KIT, 2024). Currently doing some works 
 
 ### Domain background
 
-- **SAR / InSAR:** Persistent Scatterer Interferometry (StaMPS, SBAS), Sentinel-1, TerraSAR-X
-- **Optical:** Sentinel-2
-- **LiDAR:** GEDI
+- **SAR / InSAR** — Persistent Scatterer Interferometry (StaMPS, SBAS), Sentinel-1, TerraSAR-X
+- **Estimation theory & UQ** — the foundations that connect naturally to ML optimization and probabilistic modeling
+- **Python / HPC** — production data pipelines on Linux clusters
 
 ---
 
 ### Currently
 
-Just finished a project on Biomass mapping in NW Iberia.
+Working through the ML learning plan in parallel with an active job/PhD search in remote sensing, radar processing, and geoscience-adjacent ML.
