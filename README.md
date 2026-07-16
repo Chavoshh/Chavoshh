@@ -15,4 +15,4 @@ My work sits at the intersection of **Earth observation**, **machine learning**,
 
 ---
 
-📍 Karlsruhe, Germany · 📫 chavosh@outlook.com
+📍 Walzbachtal, Germany · 📫 chavosh@outlook.com
